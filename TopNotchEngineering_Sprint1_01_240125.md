@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-**Date & Time:** January 24, 2023 | 17:45  
+**Date & Time:** January 24, 2023 | 17:45 - 19:25  
 **Location:** Concordia University, Hall Building, Room H929  
 
 ---
