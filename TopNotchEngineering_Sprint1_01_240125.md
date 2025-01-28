@@ -57,12 +57,12 @@
 
 1. **Set up Discord Server**  
    - _Assigned to:_ Andy Gabriel Ordy Honla  
-   - _Deadline:_ ASAP  
+   - _Deadline:_ End of today's lab 
    - Each member should join and familiarize themselves with the channels once the server is ready.
 
 2. **Finalize GitHub Repository Structure**  
    - _Assigned to:_ Shadi Marzouk  
-   - _Deadline:_ Next meeting  
+   - _Deadline:_ End of today's lab
    - Ensure README files, branch protection, and collaboration rules are in place.
 
 ---
