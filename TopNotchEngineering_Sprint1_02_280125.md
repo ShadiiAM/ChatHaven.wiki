@@ -6,9 +6,9 @@
 ---
 
 ## 1. Attendance  
-- **Shadi Marzouk (Secretary)**  
-- **Vanessa Cherbaka**  
-- **Andy Gabriel Ordy Honla (Scrum Master)**  
+- **Shadi Marzouk (Scrum Master)**  
+- **Vanessa Cherbaka (Secretary)**  
+- **Andy Gabriel Ordy Honla**  
 - **Kalin Milanov**  
 - **Scott Svendsen**  
 - **Weitao Zhang**  
