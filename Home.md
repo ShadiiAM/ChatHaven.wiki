@@ -12,12 +12,12 @@ Use the links below or the sidebar to explore different sections of the project:
 
 ## Team Members
 The project is being developed by:
-- **Shadi Marzouk** (Frontend Developer)
-- **Andy Gabriel Ordy Honla** (Frontend Developer)
-- **Scott Svendsen** (Frontend Developer)
-- **Vanessa Cherbaka** (Backend Developer)
-- **Weitao Zhang** (Backend Developer)
-- **Kalin Milanov** (Backend Developer)
+- **Shadi Marzouk** (Frontend)
+- **Andy Gabriel Ordy Honla** (Frontend)
+- **Scott Svendsen** (Frontend)
+- **Vanessa Cherbaka** (Backend)
+- **Weitao Zhang** (Backend)
+- **Kalin Milanov** (Backend)
 
 ## Sprint 1 Goals
 For Sprint 1, our team is focused on:
