@@ -14,3 +14,4 @@
 | 31/01/2025     | Added sign-in forms for both user and admin                                        | 1.5                |
 | 02/02/2025     | Added sign-up forms for both user and admin                                        | 1.5                |
 | 03/02/2025     | Assisted on user dashboard creation and profile button functionality               | 3                  |
+
