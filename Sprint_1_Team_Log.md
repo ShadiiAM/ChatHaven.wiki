@@ -1,5 +1,3 @@
-# Task Log
-
 | **Member Name** | **ID**      | **Role**   |
 |------------------|-------------|------------|
 | Shadi Marzouk    | 27231466    | Frontend   |
