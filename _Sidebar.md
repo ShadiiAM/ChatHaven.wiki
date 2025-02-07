@@ -1,4 +1,4 @@
 # Sprint 1 Documents
 
-- [Meeting Minutes](Meeting-Minutes)
+- [Meeting Minutes](TopNotchEngineering_Sprint1_01_240125)
 - [Task Logs](Task-Logs)
