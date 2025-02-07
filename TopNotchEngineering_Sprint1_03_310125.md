@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 **Date & Time:** January 31, 2025 | 17:45 - 19:25  
-**Location:** Discord  
+**Location:** Concordia University  
 
 ---
 
