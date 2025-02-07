@@ -29,7 +29,7 @@
 - Each team member provided an update on their completed tasks.  
 - Most backend authentication functions are now operational.  
 - Frontend pages for user login and registration are near completion.  
-- Database setup is complete, and testing is ongoing.  
+- Database hosting and setup is complete, and testing is ongoing.  
 - Some minor bugs were reported and have been assigned for resolution.  
 
 ### 3.2 Discuss Remaining Tasks  
