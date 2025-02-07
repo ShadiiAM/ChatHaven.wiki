@@ -1,8 +1,7 @@
 # Meeting Minutes
 
 **Date & Time:** January 31, 2025 | 17:45 - 19:25  
-**Location:** Concordia University  
-
+**Location:** Concordia University, Hall Building, Room H929
 ---
 
 ## 1. Attendance  
