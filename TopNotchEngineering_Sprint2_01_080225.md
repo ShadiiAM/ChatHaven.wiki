@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-**Date & Time:** February 7th, 2025 | 13:00 - 13:40
+**Date & Time:** February 8th, 2025 | 13:00 - 13:40
 **Location:** Discord  
 
 ---
