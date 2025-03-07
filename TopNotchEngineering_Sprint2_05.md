@@ -24,14 +24,14 @@
 ## 3. Discussion and Decisions  
 
 ### 3.1 Current progress
- Each teammate showed what has been worked on since last meeting
- Backend is progressing properly
- CI/CD is slow to figure out and implement
+ - Each teammate showed what has been worked on since last meeting
+ - Backend is progressing properly
+ - CI/CD is slow to figure out and implement
 
 ### 3.2 Task discussion
- Discussion of next tasks for both front and backend
- following a guide/tutorial for CI/CD
- frontend is basically done for sprint 2
+ - Discussion of next tasks for both front and backend
+ - following a guide/tutorial for CI/CD
+ - frontend is basically done for sprint 2
  
 ---
 ##4. Decision Items
@@ -40,8 +40,8 @@
  3. Progress is going to slowdown as midterms arrive after break
 
 ## 5. Next Meeting
-**Date and Time** February 27-28, Time: TBD 
- - To be confirmed on discord
+**Date and Time** 
+ - To be organized on discord
 **
 
 **Meeting Adjourned at 2:15**  
