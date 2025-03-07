@@ -37,7 +37,7 @@
  - Will be implemented later
 
 ---
-##4. Decision Items
+## 4. Decision Items
 1. Shadi will be focusing on implementing CI/CD with frontend
 2. Acceptance test are to be focused before next meeting
 3. Backend will focus tasks
