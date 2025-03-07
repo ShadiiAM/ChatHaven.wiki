@@ -34,7 +34,7 @@
  - frontend is basically done for sprint 2
  
 ---
-##4. Decision Items
+## 4. Decision Items
  1. Find a guide for CI/CD
  2. Frontend to look and fix any issues/bugs
  3. Progress is going to slowdown as midterms arrive after break
