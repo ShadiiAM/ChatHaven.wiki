@@ -23,18 +23,18 @@
 
 ## 3. Discussion and Decisions  
 
-### 3.1
- Current tasks are being worked on at a proper pace on track for sprint 2 delivery
- Most of frontend for sprint 2 is completed 
- some UI bugs are found
+### 3.1 Current Progress
+ - Current tasks are being worked on at a proper pace on track for sprint 2 delivery
+ - Most of frontend for sprint 2 is completed 
+ - some UI bugs are found
 
-### 3.2 
- CI/CD pipeline to be implemented by shadi with frontend
- research on how is to be done
+### 3.2 CI/CD
+ - CI/CD pipeline to be implemented by shadi with frontend
+ - research on how is to be done
 
-### 3.3
- Acceptance tests for Sprint 1 are all made in the issues page
- Will be implemented later
+### 3.3 Acceptance testing
+ - Acceptance tests for Sprint 1 are all made in the issues page
+ - Will be implemented later
 
 ---
 ##4. Decision Items
