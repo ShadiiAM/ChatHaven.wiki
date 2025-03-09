@@ -8,7 +8,7 @@
 ## 1. Attendance  
 - **Shadi Marzouk**  
 - **Vanessa Cherbaka**  
-- **Andy Gabriel Ordy Honla**  
+- **Andy Gabriel Ordy Honla (Product Owner)**  
 - **Kalin Milanov (Scrum Master)**  
 - **Scott Svendsen (Secretary)**  
 - **Weitao Zhang**  
