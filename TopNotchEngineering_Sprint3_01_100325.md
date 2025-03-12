@@ -68,7 +68,6 @@
 - **Proposed Agenda:**  
   1. Progress check on Sprint 3 development tasks.  
   2. Address any challenges or blockers.  
-  3. Review initial testing results.  
-  4. Plan for finalizing Sprint 3 deliverables.  
+  3. Review initial testing results. 
 
 **Meeting Adjourned at 19:30**  
