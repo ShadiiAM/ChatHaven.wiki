@@ -59,8 +59,6 @@
 ## 5. Next Meeting  
 - **Date & Time:** March 19th, 2025 (TBD on Discord)  
 - **Proposed Agenda:**  
-  1. Discuss feasibility of implementing dark mode.   
-  2. Review early feedback on UI design improvements.  
-  3. Outline testing strategies for new features.  
+  1. Discuss feasibility of implementing disappearing messages.    
 
 **Meeting Adjourned at 16:30**  
