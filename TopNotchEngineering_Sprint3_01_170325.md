@@ -57,8 +57,8 @@
 ---
 
 ## 5. Next Meeting  
-- **Date & Time:** March 19th, 2025 (TBD on Discord)  
+- **Date & Time:** March 24th, 2025 (TBD on Discord)  
 - **Proposed Agenda:**  
-  1. Discuss feasibility of implementing disappearing messages.    
+  1. Discuss feasibility of implementing a new feature (possibly, disappearing messages).    
 
 **Meeting Adjourned at 16:30**  
