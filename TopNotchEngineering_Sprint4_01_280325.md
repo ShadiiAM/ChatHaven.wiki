@@ -1,7 +1,7 @@
 # Meeting Minutes
 
-**Date & Time:** March 22th, 2025 | 17:00 - 18:00  
-**Location:** Zoom  
+**Date & Time:** March 28th, 2025 | 17:45 - 19:30  
+**Location:** Lab  
 
 ---
 
@@ -62,4 +62,4 @@
   2. Address any challenges or blockers.  
   3. Review initial testing results. 
 
-**Meeting Adjourned at 18:00**  
+**Meeting Adjourned at 19:30**  
