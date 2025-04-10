@@ -49,17 +49,16 @@
 
 1. **Get approval for unique features** 
 
-3. **Setup Sonar testing**
+2. **Setup Sonar testing**
 
-4. **Organize Sprint 4 Testing Plan**
+3. **Organize Sprint 4 Testing Plan**
 
 ---
 
 ## 5. Next Meeting  
 - **Date & Time:** To be confirmed on Discord  
 - **Proposed Agenda:**  
-  1. Progress check on Sprint 4 development tasks.  
-  2. Address any challenges or blockers.  
-  3. Review initial testing results. 
+  1. Keep discussing potential unique features.    
+  2. Review initial Sonar testing results. 
 
 **Meeting Adjourned at 19:30**  
