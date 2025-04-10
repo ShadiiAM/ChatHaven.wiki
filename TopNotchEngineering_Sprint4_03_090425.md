@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-**Date & Time:** April 9th, 2025 | 1800 - 1930  
+**Date & Time:** April 9th, 2025 | 1800
 **Location:** Lab  
 
 ---
