@@ -32,7 +32,7 @@
 - Need to remove unused variables  
 - Need to remove refactor smelly code  
 
-### 3.3 Action Items  
+### 3.3 Next steps 
 - Team members to start working on assigned tasks ASAP.  
 - Ensure all user stories are documented and tracked in the project repository.  
 - Schedule a follow-up meeting to review work before demo.  
